@@ -10,26 +10,22 @@ library(ggtext)
 
 # Read data ---------------------------------------------------------------
 
-iml <- read_rds(file.path(data, "iml.rds"))
+iml_departamento <- read_rds(file.path(data, "iml_departamento.rds")) %>%
+  group_by(year, departamento) %>%
+  summarize(total = sum(casos), anuario = all(fuente == "anuario"), .groups = "drop")
 
 # Plot --------------------------------------------------------------------
 
-
-iml %>%
-  group_by(year, circunscripcion) %>% 
-  summarize(total = sum(casos, na.rm = TRUE)) %>% 
-  ungroup() %>% 
-  group_by(circunscripcion) %>% 
-  add_count(circunscripcion) %>% 
-  filter(n == 6) %>% 
-  ggplot(aes(x = year, y = total, group = circunscripcion, color = circunscripcion)) +
-  geom_line(size = 1.2) +
-  facet_wrap(~circunscripcion, scales = "free_y") +
-  scale_x_continuous(breaks = c(2015, 2017, 2019)) +
+iml_departamento %>%
+  ggplot(aes(x = year, y = total, color = departamento)) +
+  geom_line(data = filter(iml_departamento, anuario), linewidth = 1.2) +
+  geom_line(data = filter(iml_departamento, year >= 2022), linewidth = 1.2, linetype = "dashed") +
+  facet_wrap(~departamento, scales = "free_y") +
+  scale_x_continuous(breaks = seq(2014, 2023, 3)) +
   scale_y_continuous(label = comma) + 
   labs(
-    title = "Total número de peritajes por circunscripción en Nicaragua", 
-    subtitle = "Periodo: 2014-2019",
+    title = "Total nÃºmero de peritajes por departamento en Nicaragua", 
+    subtitle = "Periodo: 2014-2023. La lÃ­nea punteada marca 2023, suma provisional de los boletines mensuales.",
     y = "Peritajes", 
     x = NULL,
     caption = "Data: Instituto de Medicina Legal | Plot: @rrmaximiliano"

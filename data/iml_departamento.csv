@@ -1,0 +1,851 @@
+year,departamento,tipologia,fuente,casos
+2014,Boaco,lesiones fisicas,anuario,476
+2014,Boaco,lesiones psiquicas,anuario,255
+2014,Boaco,peritacion tanatologica,anuario,56
+2014,Boaco,violencia dentro de la familia,anuario,235
+2014,Boaco,violencia sexual,anuario,180
+2014,Carazo,lesiones fisicas,anuario,1602
+2014,Carazo,lesiones psiquicas,anuario,268
+2014,Carazo,peritacion tanatologica,anuario,63
+2014,Carazo,violencia dentro de la familia,anuario,634
+2014,Carazo,violencia sexual,anuario,174
+2014,Chinandega,lesiones fisicas,anuario,1203
+2014,Chinandega,lesiones psiquicas,anuario,1009
+2014,Chinandega,peritacion tanatologica,anuario,122
+2014,Chinandega,violencia dentro de la familia,anuario,531
+2014,Chinandega,violencia sexual,anuario,456
+2014,Chontales,lesiones fisicas,anuario,554
+2014,Chontales,lesiones psiquicas,anuario,443
+2014,Chontales,peritacion tanatologica,anuario,66
+2014,Chontales,violencia dentro de la familia,anuario,213
+2014,Chontales,violencia sexual,anuario,303
+2014,Costa Caribe Norte,lesiones fisicas,anuario,1169
+2014,Costa Caribe Norte,lesiones psiquicas,anuario,312
+2014,Costa Caribe Norte,peritacion tanatologica,anuario,127
+2014,Costa Caribe Norte,violencia dentro de la familia,anuario,540
+2014,Costa Caribe Norte,violencia sexual,anuario,371
+2014,Costa Caribe Sur,lesiones fisicas,anuario,882
+2014,Costa Caribe Sur,lesiones psiquicas,anuario,355
+2014,Costa Caribe Sur,peritacion tanatologica,anuario,107
+2014,Costa Caribe Sur,violencia dentro de la familia,anuario,300
+2014,Costa Caribe Sur,violencia sexual,anuario,318
+2014,Estelí,lesiones fisicas,anuario,911
+2014,Estelí,lesiones psiquicas,anuario,636
+2014,Estelí,peritacion tanatologica,anuario,99
+2014,Estelí,violencia dentro de la familia,anuario,273
+2014,Estelí,violencia sexual,anuario,213
+2014,Granada,lesiones fisicas,anuario,1262
+2014,Granada,lesiones psiquicas,anuario,86
+2014,Granada,peritacion tanatologica,anuario,63
+2014,Granada,violencia dentro de la familia,anuario,395
+2014,Granada,violencia sexual,anuario,231
+2014,Jinotega,lesiones fisicas,anuario,701
+2014,Jinotega,lesiones psiquicas,anuario,397
+2014,Jinotega,peritacion tanatologica,anuario,94
+2014,Jinotega,violencia dentro de la familia,anuario,143
+2014,Jinotega,violencia sexual,anuario,246
+2014,León,lesiones fisicas,anuario,1069
+2014,León,lesiones psiquicas,anuario,582
+2014,León,peritacion tanatologica,anuario,91
+2014,León,violencia dentro de la familia,anuario,454
+2014,León,violencia sexual,anuario,365
+2014,Madriz,lesiones fisicas,anuario,385
+2014,Madriz,lesiones psiquicas,anuario,150
+2014,Madriz,peritacion tanatologica,anuario,34
+2014,Madriz,violencia dentro de la familia,anuario,101
+2014,Madriz,violencia sexual,anuario,113
+2014,Managua,lesiones fisicas,anuario,7481
+2014,Managua,lesiones psiquicas,anuario,6869
+2014,Managua,peritacion tanatologica,anuario,525
+2014,Managua,violencia dentro de la familia,anuario,3634
+2014,Managua,violencia sexual,anuario,1703
+2014,Masaya,lesiones fisicas,anuario,2136
+2014,Masaya,lesiones psiquicas,anuario,0
+2014,Masaya,peritacion tanatologica,anuario,81
+2014,Masaya,violencia dentro de la familia,anuario,727
+2014,Masaya,violencia sexual,anuario,457
+2014,Matagalpa,lesiones fisicas,anuario,1318
+2014,Matagalpa,lesiones psiquicas,anuario,438
+2014,Matagalpa,peritacion tanatologica,anuario,200
+2014,Matagalpa,violencia dentro de la familia,anuario,327
+2014,Matagalpa,violencia sexual,anuario,444
+2014,Nueva Segovia,lesiones fisicas,anuario,447
+2014,Nueva Segovia,lesiones psiquicas,anuario,131
+2014,Nueva Segovia,peritacion tanatologica,anuario,39
+2014,Nueva Segovia,violencia dentro de la familia,anuario,101
+2014,Nueva Segovia,violencia sexual,anuario,98
+2014,Rivas,lesiones fisicas,anuario,660
+2014,Rivas,lesiones psiquicas,anuario,0
+2014,Rivas,peritacion tanatologica,anuario,77
+2014,Rivas,violencia dentro de la familia,anuario,330
+2014,Rivas,violencia sexual,anuario,204
+2014,Río San Juan,lesiones fisicas,anuario,251
+2014,Río San Juan,lesiones psiquicas,anuario,85
+2014,Río San Juan,peritacion tanatologica,anuario,26
+2014,Río San Juan,violencia dentro de la familia,anuario,129
+2014,Río San Juan,violencia sexual,anuario,176
+2015,Boaco,lesiones fisicas,anuario,652
+2015,Boaco,lesiones psiquicas,anuario,270
+2015,Boaco,peritacion tanatologica,anuario,55
+2015,Boaco,violencia dentro de la familia,anuario,220
+2015,Boaco,violencia sexual,anuario,191
+2015,Carazo,lesiones fisicas,anuario,1773
+2015,Carazo,lesiones psiquicas,anuario,177
+2015,Carazo,peritacion tanatologica,anuario,66
+2015,Carazo,violencia dentro de la familia,anuario,545
+2015,Carazo,violencia sexual,anuario,178
+2015,Chinandega,lesiones fisicas,anuario,1933
+2015,Chinandega,lesiones psiquicas,anuario,677
+2015,Chinandega,peritacion tanatologica,anuario,134
+2015,Chinandega,violencia dentro de la familia,anuario,578
+2015,Chinandega,violencia sexual,anuario,403
+2015,Chontales,lesiones fisicas,anuario,611
+2015,Chontales,lesiones psiquicas,anuario,441
+2015,Chontales,peritacion tanatologica,anuario,47
+2015,Chontales,violencia dentro de la familia,anuario,157
+2015,Chontales,violencia sexual,anuario,180
+2015,Costa Caribe Norte,lesiones fisicas,anuario,1172
+2015,Costa Caribe Norte,lesiones psiquicas,anuario,291
+2015,Costa Caribe Norte,peritacion tanatologica,anuario,130
+2015,Costa Caribe Norte,violencia dentro de la familia,anuario,446
+2015,Costa Caribe Norte,violencia sexual,anuario,309
+2015,Costa Caribe Sur,lesiones fisicas,anuario,1030
+2015,Costa Caribe Sur,lesiones psiquicas,anuario,346
+2015,Costa Caribe Sur,peritacion tanatologica,anuario,105
+2015,Costa Caribe Sur,violencia dentro de la familia,anuario,311
+2015,Costa Caribe Sur,violencia sexual,anuario,330
+2015,Estelí,lesiones fisicas,anuario,1023
+2015,Estelí,lesiones psiquicas,anuario,480
+2015,Estelí,peritacion tanatologica,anuario,92
+2015,Estelí,violencia dentro de la familia,anuario,251
+2015,Estelí,violencia sexual,anuario,193
+2015,Granada,lesiones fisicas,anuario,1413
+2015,Granada,lesiones psiquicas,anuario,461
+2015,Granada,peritacion tanatologica,anuario,76
+2015,Granada,violencia dentro de la familia,anuario,449
+2015,Granada,violencia sexual,anuario,191
+2015,Jinotega,lesiones fisicas,anuario,959
+2015,Jinotega,lesiones psiquicas,anuario,244
+2015,Jinotega,peritacion tanatologica,anuario,104
+2015,Jinotega,violencia dentro de la familia,anuario,152
+2015,Jinotega,violencia sexual,anuario,213
+2015,León,lesiones fisicas,anuario,1759
+2015,León,lesiones psiquicas,anuario,535
+2015,León,peritacion tanatologica,anuario,118
+2015,León,violencia dentro de la familia,anuario,474
+2015,León,violencia sexual,anuario,318
+2015,Madriz,lesiones fisicas,anuario,429
+2015,Madriz,lesiones psiquicas,anuario,133
+2015,Madriz,peritacion tanatologica,anuario,31
+2015,Madriz,violencia dentro de la familia,anuario,111
+2015,Madriz,violencia sexual,anuario,101
+2015,Managua,lesiones fisicas,anuario,9951
+2015,Managua,lesiones psiquicas,anuario,7974
+2015,Managua,peritacion tanatologica,anuario,575
+2015,Managua,violencia dentro de la familia,anuario,3544
+2015,Managua,violencia sexual,anuario,1658
+2015,Masaya,lesiones fisicas,anuario,2680
+2015,Masaya,lesiones psiquicas,anuario,70
+2015,Masaya,peritacion tanatologica,anuario,89
+2015,Masaya,violencia dentro de la familia,anuario,799
+2015,Masaya,violencia sexual,anuario,467
+2015,Matagalpa,lesiones fisicas,anuario,1555
+2015,Matagalpa,lesiones psiquicas,anuario,551
+2015,Matagalpa,peritacion tanatologica,anuario,212
+2015,Matagalpa,violencia dentro de la familia,anuario,253
+2015,Matagalpa,violencia sexual,anuario,359
+2015,Nueva Segovia,lesiones fisicas,anuario,503
+2015,Nueva Segovia,lesiones psiquicas,anuario,142
+2015,Nueva Segovia,peritacion tanatologica,anuario,47
+2015,Nueva Segovia,violencia dentro de la familia,anuario,98
+2015,Nueva Segovia,violencia sexual,anuario,139
+2015,Rivas,lesiones fisicas,anuario,1035
+2015,Rivas,lesiones psiquicas,anuario,79
+2015,Rivas,peritacion tanatologica,anuario,92
+2015,Rivas,violencia dentro de la familia,anuario,302
+2015,Rivas,violencia sexual,anuario,143
+2015,Río San Juan,lesiones fisicas,anuario,264
+2015,Río San Juan,lesiones psiquicas,anuario,128
+2015,Río San Juan,peritacion tanatologica,anuario,31
+2015,Río San Juan,violencia dentro de la familia,anuario,133
+2015,Río San Juan,violencia sexual,anuario,223
+2016,Boaco,lesiones fisicas,anuario,681
+2016,Boaco,lesiones psiquicas,anuario,305
+2016,Boaco,peritacion tanatologica,anuario,47
+2016,Boaco,violencia dentro de la familia,anuario,129
+2016,Boaco,violencia sexual,anuario,128
+2016,Carazo,lesiones fisicas,anuario,2033
+2016,Carazo,lesiones psiquicas,anuario,515
+2016,Carazo,peritacion tanatologica,anuario,75
+2016,Carazo,violencia dentro de la familia,anuario,584
+2016,Carazo,violencia sexual,anuario,183
+2016,Chinandega,lesiones fisicas,anuario,1659
+2016,Chinandega,lesiones psiquicas,anuario,985
+2016,Chinandega,peritacion tanatologica,anuario,144
+2016,Chinandega,violencia dentro de la familia,anuario,553
+2016,Chinandega,violencia sexual,anuario,273
+2016,Chontales,lesiones fisicas,anuario,1106
+2016,Chontales,lesiones psiquicas,anuario,460
+2016,Chontales,peritacion tanatologica,anuario,77
+2016,Chontales,violencia dentro de la familia,anuario,140
+2016,Chontales,violencia sexual,anuario,183
+2016,Costa Caribe Norte,lesiones fisicas,anuario,1311
+2016,Costa Caribe Norte,lesiones psiquicas,anuario,471
+2016,Costa Caribe Norte,peritacion tanatologica,anuario,136
+2016,Costa Caribe Norte,violencia dentro de la familia,anuario,463
+2016,Costa Caribe Norte,violencia sexual,anuario,343
+2016,Costa Caribe Sur,lesiones fisicas,anuario,1107
+2016,Costa Caribe Sur,lesiones psiquicas,anuario,458
+2016,Costa Caribe Sur,peritacion tanatologica,anuario,114
+2016,Costa Caribe Sur,violencia dentro de la familia,anuario,258
+2016,Costa Caribe Sur,violencia sexual,anuario,278
+2016,Estelí,lesiones fisicas,anuario,1040
+2016,Estelí,lesiones psiquicas,anuario,433
+2016,Estelí,peritacion tanatologica,anuario,117
+2016,Estelí,violencia dentro de la familia,anuario,233
+2016,Estelí,violencia sexual,anuario,161
+2016,Granada,lesiones fisicas,anuario,1707
+2016,Granada,lesiones psiquicas,anuario,880
+2016,Granada,peritacion tanatologica,anuario,74
+2016,Granada,violencia dentro de la familia,anuario,437
+2016,Granada,violencia sexual,anuario,216
+2016,Jinotega,lesiones fisicas,anuario,1080
+2016,Jinotega,lesiones psiquicas,anuario,646
+2016,Jinotega,peritacion tanatologica,anuario,111
+2016,Jinotega,violencia dentro de la familia,anuario,236
+2016,Jinotega,violencia sexual,anuario,272
+2016,León,lesiones fisicas,anuario,1820
+2016,León,lesiones psiquicas,anuario,1381
+2016,León,peritacion tanatologica,anuario,122
+2016,León,violencia dentro de la familia,anuario,533
+2016,León,violencia sexual,anuario,324
+2016,Madriz,lesiones fisicas,anuario,444
+2016,Madriz,lesiones psiquicas,anuario,199
+2016,Madriz,peritacion tanatologica,anuario,35
+2016,Madriz,violencia dentro de la familia,anuario,90
+2016,Madriz,violencia sexual,anuario,88
+2016,Managua,lesiones fisicas,anuario,10613
+2016,Managua,lesiones psiquicas,anuario,5929
+2016,Managua,peritacion tanatologica,anuario,521
+2016,Managua,violencia dentro de la familia,anuario,3124
+2016,Managua,violencia sexual,anuario,1333
+2016,Masaya,lesiones fisicas,anuario,3369
+2016,Masaya,lesiones psiquicas,anuario,878
+2016,Masaya,peritacion tanatologica,anuario,118
+2016,Masaya,violencia dentro de la familia,anuario,585
+2016,Masaya,violencia sexual,anuario,356
+2016,Matagalpa,lesiones fisicas,anuario,1687
+2016,Matagalpa,lesiones psiquicas,anuario,691
+2016,Matagalpa,peritacion tanatologica,anuario,220
+2016,Matagalpa,violencia dentro de la familia,anuario,334
+2016,Matagalpa,violencia sexual,anuario,360
+2016,Nueva Segovia,lesiones fisicas,anuario,529
+2016,Nueva Segovia,lesiones psiquicas,anuario,141
+2016,Nueva Segovia,peritacion tanatologica,anuario,50
+2016,Nueva Segovia,violencia dentro de la familia,anuario,90
+2016,Nueva Segovia,violencia sexual,anuario,120
+2016,Rivas,lesiones fisicas,anuario,955
+2016,Rivas,lesiones psiquicas,anuario,287
+2016,Rivas,peritacion tanatologica,anuario,88
+2016,Rivas,violencia dentro de la familia,anuario,137
+2016,Rivas,violencia sexual,anuario,153
+2016,Río San Juan,lesiones fisicas,anuario,318
+2016,Río San Juan,lesiones psiquicas,anuario,252
+2016,Río San Juan,peritacion tanatologica,anuario,31
+2016,Río San Juan,violencia dentro de la familia,anuario,121
+2016,Río San Juan,violencia sexual,anuario,170
+2017,Boaco,lesiones fisicas,anuario,540
+2017,Boaco,lesiones psiquicas,anuario,358
+2017,Boaco,peritacion tanatologica,anuario,46
+2017,Boaco,violencia dentro de la familia,anuario,149
+2017,Boaco,violencia sexual,anuario,129
+2017,Carazo,lesiones fisicas,anuario,1550
+2017,Carazo,lesiones psiquicas,anuario,477
+2017,Carazo,peritacion tanatologica,anuario,79
+2017,Carazo,violencia dentro de la familia,anuario,589
+2017,Carazo,violencia sexual,anuario,136
+2017,Chinandega,lesiones fisicas,anuario,1485
+2017,Chinandega,lesiones psiquicas,anuario,1880
+2017,Chinandega,peritacion tanatologica,anuario,138
+2017,Chinandega,violencia dentro de la familia,anuario,706
+2017,Chinandega,violencia sexual,anuario,372
+2017,Chontales,lesiones fisicas,anuario,743
+2017,Chontales,lesiones psiquicas,anuario,468
+2017,Chontales,peritacion tanatologica,anuario,81
+2017,Chontales,violencia dentro de la familia,anuario,141
+2017,Chontales,violencia sexual,anuario,183
+2017,Costa Caribe Norte,lesiones fisicas,anuario,1365
+2017,Costa Caribe Norte,lesiones psiquicas,anuario,540
+2017,Costa Caribe Norte,peritacion tanatologica,anuario,144
+2017,Costa Caribe Norte,violencia dentro de la familia,anuario,489
+2017,Costa Caribe Norte,violencia sexual,anuario,383
+2017,Costa Caribe Sur,lesiones fisicas,anuario,895
+2017,Costa Caribe Sur,lesiones psiquicas,anuario,433
+2017,Costa Caribe Sur,peritacion tanatologica,anuario,104
+2017,Costa Caribe Sur,violencia dentro de la familia,anuario,288
+2017,Costa Caribe Sur,violencia sexual,anuario,282
+2017,Estelí,lesiones fisicas,anuario,896
+2017,Estelí,lesiones psiquicas,anuario,599
+2017,Estelí,peritacion tanatologica,anuario,123
+2017,Estelí,violencia dentro de la familia,anuario,318
+2017,Estelí,violencia sexual,anuario,180
+2017,Granada,lesiones fisicas,anuario,1414
+2017,Granada,lesiones psiquicas,anuario,731
+2017,Granada,peritacion tanatologica,anuario,70
+2017,Granada,violencia dentro de la familia,anuario,490
+2017,Granada,violencia sexual,anuario,224
+2017,Jinotega,lesiones fisicas,anuario,1007
+2017,Jinotega,lesiones psiquicas,anuario,694
+2017,Jinotega,peritacion tanatologica,anuario,117
+2017,Jinotega,violencia dentro de la familia,anuario,250
+2017,Jinotega,violencia sexual,anuario,250
+2017,León,lesiones fisicas,anuario,1644
+2017,León,lesiones psiquicas,anuario,1068
+2017,León,peritacion tanatologica,anuario,132
+2017,León,violencia dentro de la familia,anuario,508
+2017,León,violencia sexual,anuario,263
+2017,Madriz,lesiones fisicas,anuario,865
+2017,Madriz,lesiones psiquicas,anuario,276
+2017,Madriz,peritacion tanatologica,anuario,55
+2017,Madriz,violencia dentro de la familia,anuario,88
+2017,Madriz,violencia sexual,anuario,82
+2017,Managua,lesiones fisicas,anuario,9344
+2017,Managua,lesiones psiquicas,anuario,5942
+2017,Managua,peritacion tanatologica,anuario,505
+2017,Managua,violencia dentro de la familia,anuario,3152
+2017,Managua,violencia sexual,anuario,1302
+2017,Masaya,lesiones fisicas,anuario,2473
+2017,Masaya,lesiones psiquicas,anuario,1003
+2017,Masaya,peritacion tanatologica,anuario,121
+2017,Masaya,violencia dentro de la familia,anuario,644
+2017,Masaya,violencia sexual,anuario,318
+2017,Matagalpa,lesiones fisicas,anuario,1485
+2017,Matagalpa,lesiones psiquicas,anuario,856
+2017,Matagalpa,peritacion tanatologica,anuario,196
+2017,Matagalpa,violencia dentro de la familia,anuario,311
+2017,Matagalpa,violencia sexual,anuario,395
+2017,Nueva Segovia,lesiones fisicas,anuario,494
+2017,Nueva Segovia,lesiones psiquicas,anuario,214
+2017,Nueva Segovia,peritacion tanatologica,anuario,54
+2017,Nueva Segovia,violencia dentro de la familia,anuario,89
+2017,Nueva Segovia,violencia sexual,anuario,90
+2017,Rivas,lesiones fisicas,anuario,1669
+2017,Rivas,lesiones psiquicas,anuario,170
+2017,Rivas,peritacion tanatologica,anuario,104
+2017,Rivas,violencia dentro de la familia,anuario,194
+2017,Rivas,violencia sexual,anuario,123
+2017,Río San Juan,lesiones fisicas,anuario,328
+2017,Río San Juan,lesiones psiquicas,anuario,295
+2017,Río San Juan,peritacion tanatologica,anuario,42
+2017,Río San Juan,violencia dentro de la familia,anuario,125
+2017,Río San Juan,violencia sexual,anuario,155
+2018,Boaco,lesiones fisicas,anuario,641
+2018,Boaco,lesiones psiquicas,anuario,313
+2018,Boaco,peritacion tanatologica,anuario,48
+2018,Boaco,violencia dentro de la familia,anuario,190
+2018,Boaco,violencia sexual,anuario,92
+2018,Carazo,lesiones fisicas,anuario,1432
+2018,Carazo,lesiones psiquicas,anuario,375
+2018,Carazo,peritacion tanatologica,anuario,57
+2018,Carazo,violencia dentro de la familia,anuario,421
+2018,Carazo,violencia sexual,anuario,137
+2018,Chinandega,lesiones fisicas,anuario,1542
+2018,Chinandega,lesiones psiquicas,anuario,1518
+2018,Chinandega,peritacion tanatologica,anuario,147
+2018,Chinandega,violencia dentro de la familia,anuario,682
+2018,Chinandega,violencia sexual,anuario,295
+2018,Chontales,lesiones fisicas,anuario,931
+2018,Chontales,lesiones psiquicas,anuario,378
+2018,Chontales,peritacion tanatologica,anuario,63
+2018,Chontales,violencia dentro de la familia,anuario,80
+2018,Chontales,violencia sexual,anuario,162
+2018,Costa Caribe Norte,lesiones fisicas,anuario,1438
+2018,Costa Caribe Norte,lesiones psiquicas,anuario,696
+2018,Costa Caribe Norte,peritacion tanatologica,anuario,117
+2018,Costa Caribe Norte,violencia dentro de la familia,anuario,469
+2018,Costa Caribe Norte,violencia sexual,anuario,322
+2018,Costa Caribe Sur,lesiones fisicas,anuario,846
+2018,Costa Caribe Sur,lesiones psiquicas,anuario,313
+2018,Costa Caribe Sur,peritacion tanatologica,anuario,100
+2018,Costa Caribe Sur,violencia dentro de la familia,anuario,261
+2018,Costa Caribe Sur,violencia sexual,anuario,202
+2018,Estelí,lesiones fisicas,anuario,1132
+2018,Estelí,lesiones psiquicas,anuario,559
+2018,Estelí,peritacion tanatologica,anuario,103
+2018,Estelí,violencia dentro de la familia,anuario,302
+2018,Estelí,violencia sexual,anuario,133
+2018,Granada,lesiones fisicas,anuario,1264
+2018,Granada,lesiones psiquicas,anuario,755
+2018,Granada,peritacion tanatologica,anuario,71
+2018,Granada,violencia dentro de la familia,anuario,480
+2018,Granada,violencia sexual,anuario,179
+2018,Jinotega,lesiones fisicas,anuario,850
+2018,Jinotega,lesiones psiquicas,anuario,696
+2018,Jinotega,peritacion tanatologica,anuario,86
+2018,Jinotega,violencia dentro de la familia,anuario,178
+2018,Jinotega,violencia sexual,anuario,261
+2018,León,lesiones fisicas,anuario,1285
+2018,León,lesiones psiquicas,anuario,928
+2018,León,peritacion tanatologica,anuario,115
+2018,León,violencia dentro de la familia,anuario,447
+2018,León,violencia sexual,anuario,216
+2018,Madriz,lesiones fisicas,anuario,513
+2018,Madriz,lesiones psiquicas,anuario,370
+2018,Madriz,peritacion tanatologica,anuario,52
+2018,Madriz,violencia dentro de la familia,anuario,124
+2018,Madriz,violencia sexual,anuario,83
+2018,Managua,lesiones fisicas,anuario,9245
+2018,Managua,lesiones psiquicas,anuario,4838
+2018,Managua,peritacion tanatologica,anuario,637
+2018,Managua,violencia dentro de la familia,anuario,2800
+2018,Managua,violencia sexual,anuario,1056
+2018,Masaya,lesiones fisicas,anuario,1791
+2018,Masaya,lesiones psiquicas,anuario,803
+2018,Masaya,peritacion tanatologica,anuario,94
+2018,Masaya,violencia dentro de la familia,anuario,438
+2018,Masaya,violencia sexual,anuario,217
+2018,Matagalpa,lesiones fisicas,anuario,1157
+2018,Matagalpa,lesiones psiquicas,anuario,738
+2018,Matagalpa,peritacion tanatologica,anuario,191
+2018,Matagalpa,violencia dentro de la familia,anuario,275
+2018,Matagalpa,violencia sexual,anuario,366
+2018,Nueva Segovia,lesiones fisicas,anuario,478
+2018,Nueva Segovia,lesiones psiquicas,anuario,286
+2018,Nueva Segovia,peritacion tanatologica,anuario,47
+2018,Nueva Segovia,violencia dentro de la familia,anuario,95
+2018,Nueva Segovia,violencia sexual,anuario,106
+2018,Rivas,lesiones fisicas,anuario,845
+2018,Rivas,lesiones psiquicas,anuario,442
+2018,Rivas,peritacion tanatologica,anuario,79
+2018,Rivas,violencia dentro de la familia,anuario,274
+2018,Rivas,violencia sexual,anuario,127
+2018,Río San Juan,lesiones fisicas,anuario,324
+2018,Río San Juan,lesiones psiquicas,anuario,278
+2018,Río San Juan,peritacion tanatologica,anuario,36
+2018,Río San Juan,violencia dentro de la familia,anuario,113
+2018,Río San Juan,violencia sexual,anuario,131
+2019,Boaco,lesiones fisicas,anuario,565
+2019,Boaco,lesiones psiquicas,anuario,370
+2019,Boaco,peritacion tanatologica,anuario,52
+2019,Boaco,violencia dentro de la familia,anuario,180
+2019,Boaco,violencia sexual,anuario,144
+2019,Carazo,lesiones fisicas,anuario,1602
+2019,Carazo,lesiones psiquicas,anuario,392
+2019,Carazo,peritacion tanatologica,anuario,85
+2019,Carazo,violencia dentro de la familia,anuario,421
+2019,Carazo,violencia sexual,anuario,135
+2019,Chinandega,lesiones fisicas,anuario,1424
+2019,Chinandega,lesiones psiquicas,anuario,1497
+2019,Chinandega,peritacion tanatologica,anuario,129
+2019,Chinandega,violencia dentro de la familia,anuario,662
+2019,Chinandega,violencia sexual,anuario,307
+2019,Chontales,lesiones fisicas,anuario,776
+2019,Chontales,lesiones psiquicas,anuario,462
+2019,Chontales,peritacion tanatologica,anuario,78
+2019,Chontales,violencia dentro de la familia,anuario,148
+2019,Chontales,violencia sexual,anuario,159
+2019,Costa Caribe Norte,lesiones fisicas,anuario,1324
+2019,Costa Caribe Norte,lesiones psiquicas,anuario,912
+2019,Costa Caribe Norte,peritacion tanatologica,anuario,139
+2019,Costa Caribe Norte,violencia dentro de la familia,anuario,520
+2019,Costa Caribe Norte,violencia sexual,anuario,326
+2019,Costa Caribe Sur,lesiones fisicas,anuario,759
+2019,Costa Caribe Sur,lesiones psiquicas,anuario,304
+2019,Costa Caribe Sur,peritacion tanatologica,anuario,110
+2019,Costa Caribe Sur,violencia dentro de la familia,anuario,250
+2019,Costa Caribe Sur,violencia sexual,anuario,241
+2019,Estelí,lesiones fisicas,anuario,1124
+2019,Estelí,lesiones psiquicas,anuario,596
+2019,Estelí,peritacion tanatologica,anuario,95
+2019,Estelí,violencia dentro de la familia,anuario,289
+2019,Estelí,violencia sexual,anuario,123
+2019,Granada,lesiones fisicas,anuario,1153
+2019,Granada,lesiones psiquicas,anuario,962
+2019,Granada,peritacion tanatologica,anuario,69
+2019,Granada,violencia dentro de la familia,anuario,457
+2019,Granada,violencia sexual,anuario,184
+2019,Jinotega,lesiones fisicas,anuario,808
+2019,Jinotega,lesiones psiquicas,anuario,856
+2019,Jinotega,peritacion tanatologica,anuario,80
+2019,Jinotega,violencia dentro de la familia,anuario,256
+2019,Jinotega,violencia sexual,anuario,306
+2019,León,lesiones fisicas,anuario,1418
+2019,León,lesiones psiquicas,anuario,767
+2019,León,peritacion tanatologica,anuario,105
+2019,León,violencia dentro de la familia,anuario,426
+2019,León,violencia sexual,anuario,292
+2019,Madriz,lesiones fisicas,anuario,431
+2019,Madriz,lesiones psiquicas,anuario,286
+2019,Madriz,peritacion tanatologica,anuario,51
+2019,Madriz,violencia dentro de la familia,anuario,98
+2019,Madriz,violencia sexual,anuario,79
+2019,Managua,lesiones fisicas,anuario,9239
+2019,Managua,lesiones psiquicas,anuario,4955
+2019,Managua,peritacion tanatologica,anuario,508
+2019,Managua,violencia dentro de la familia,anuario,2989
+2019,Managua,violencia sexual,anuario,1253
+2019,Masaya,lesiones fisicas,anuario,1797
+2019,Masaya,lesiones psiquicas,anuario,1082
+2019,Masaya,peritacion tanatologica,anuario,105
+2019,Masaya,violencia dentro de la familia,anuario,714
+2019,Masaya,violencia sexual,anuario,336
+2019,Matagalpa,lesiones fisicas,anuario,1173
+2019,Matagalpa,lesiones psiquicas,anuario,649
+2019,Matagalpa,peritacion tanatologica,anuario,202
+2019,Matagalpa,violencia dentro de la familia,anuario,254
+2019,Matagalpa,violencia sexual,anuario,320
+2019,Nueva Segovia,lesiones fisicas,anuario,476
+2019,Nueva Segovia,lesiones psiquicas,anuario,321
+2019,Nueva Segovia,peritacion tanatologica,anuario,63
+2019,Nueva Segovia,violencia dentro de la familia,anuario,115
+2019,Nueva Segovia,violencia sexual,anuario,129
+2019,Rivas,lesiones fisicas,anuario,846
+2019,Rivas,lesiones psiquicas,anuario,471
+2019,Rivas,peritacion tanatologica,anuario,92
+2019,Rivas,violencia dentro de la familia,anuario,239
+2019,Rivas,violencia sexual,anuario,128
+2019,Río San Juan,lesiones fisicas,anuario,325
+2019,Río San Juan,lesiones psiquicas,anuario,250
+2019,Río San Juan,peritacion tanatologica,anuario,55
+2019,Río San Juan,violencia dentro de la familia,anuario,119
+2019,Río San Juan,violencia sexual,anuario,105
+2020,Boaco,lesiones fisicas,anuario,558
+2020,Boaco,lesiones psiquicas,anuario,466
+2020,Boaco,peritacion tanatologica,anuario,49
+2020,Boaco,violencia dentro de la familia,anuario,265
+2020,Boaco,violencia sexual,anuario,112
+2020,Carazo,lesiones fisicas,anuario,1370
+2020,Carazo,lesiones psiquicas,anuario,703
+2020,Carazo,peritacion tanatologica,anuario,63
+2020,Carazo,violencia dentro de la familia,anuario,524
+2020,Carazo,violencia sexual,anuario,140
+2020,Chinandega,lesiones fisicas,anuario,1412
+2020,Chinandega,lesiones psiquicas,anuario,1722
+2020,Chinandega,peritacion tanatologica,anuario,171
+2020,Chinandega,violencia dentro de la familia,anuario,770
+2020,Chinandega,violencia sexual,anuario,390
+2020,Chontales,lesiones fisicas,anuario,737
+2020,Chontales,lesiones psiquicas,anuario,451
+2020,Chontales,peritacion tanatologica,anuario,83
+2020,Chontales,violencia dentro de la familia,anuario,177
+2020,Chontales,violencia sexual,anuario,167
+2020,Costa Caribe Norte,lesiones fisicas,anuario,1139
+2020,Costa Caribe Norte,lesiones psiquicas,anuario,882
+2020,Costa Caribe Norte,peritacion tanatologica,anuario,139
+2020,Costa Caribe Norte,violencia dentro de la familia,anuario,484
+2020,Costa Caribe Norte,violencia sexual,anuario,427
+2020,Costa Caribe Sur,lesiones fisicas,anuario,753
+2020,Costa Caribe Sur,lesiones psiquicas,anuario,370
+2020,Costa Caribe Sur,peritacion tanatologica,anuario,110
+2020,Costa Caribe Sur,violencia dentro de la familia,anuario,261
+2020,Costa Caribe Sur,violencia sexual,anuario,235
+2020,Estelí,lesiones fisicas,anuario,1036
+2020,Estelí,lesiones psiquicas,anuario,755
+2020,Estelí,peritacion tanatologica,anuario,96
+2020,Estelí,violencia dentro de la familia,anuario,375
+2020,Estelí,violencia sexual,anuario,162
+2020,Granada,lesiones fisicas,anuario,1089
+2020,Granada,lesiones psiquicas,anuario,959
+2020,Granada,peritacion tanatologica,anuario,71
+2020,Granada,violencia dentro de la familia,anuario,482
+2020,Granada,violencia sexual,anuario,188
+2020,Jinotega,lesiones fisicas,anuario,692
+2020,Jinotega,lesiones psiquicas,anuario,719
+2020,Jinotega,peritacion tanatologica,anuario,69
+2020,Jinotega,violencia dentro de la familia,anuario,274
+2020,Jinotega,violencia sexual,anuario,213
+2020,León,lesiones fisicas,anuario,1364
+2020,León,lesiones psiquicas,anuario,1193
+2020,León,peritacion tanatologica,anuario,107
+2020,León,violencia dentro de la familia,anuario,522
+2020,León,violencia sexual,anuario,273
+2020,Madriz,lesiones fisicas,anuario,338
+2020,Madriz,lesiones psiquicas,anuario,291
+2020,Madriz,peritacion tanatologica,anuario,52
+2020,Madriz,violencia dentro de la familia,anuario,99
+2020,Madriz,violencia sexual,anuario,94
+2020,Managua,lesiones fisicas,anuario,8575
+2020,Managua,lesiones psiquicas,anuario,5779
+2020,Managua,peritacion tanatologica,anuario,460
+2020,Managua,violencia dentro de la familia,anuario,3159
+2020,Managua,violencia sexual,anuario,1376
+2020,Masaya,lesiones fisicas,anuario,1726
+2020,Masaya,lesiones psiquicas,anuario,1011
+2020,Masaya,peritacion tanatologica,anuario,114
+2020,Masaya,violencia dentro de la familia,anuario,647
+2020,Masaya,violencia sexual,anuario,290
+2020,Matagalpa,lesiones fisicas,anuario,1203
+2020,Matagalpa,lesiones psiquicas,anuario,632
+2020,Matagalpa,peritacion tanatologica,anuario,230
+2020,Matagalpa,violencia dentro de la familia,anuario,305
+2020,Matagalpa,violencia sexual,anuario,284
+2020,Nueva Segovia,lesiones fisicas,anuario,414
+2020,Nueva Segovia,lesiones psiquicas,anuario,414
+2020,Nueva Segovia,peritacion tanatologica,anuario,55
+2020,Nueva Segovia,violencia dentro de la familia,anuario,130
+2020,Nueva Segovia,violencia sexual,anuario,127
+2020,Rivas,lesiones fisicas,anuario,714
+2020,Rivas,lesiones psiquicas,anuario,516
+2020,Rivas,peritacion tanatologica,anuario,95
+2020,Rivas,violencia dentro de la familia,anuario,239
+2020,Rivas,violencia sexual,anuario,121
+2020,Río San Juan,lesiones fisicas,anuario,256
+2020,Río San Juan,lesiones psiquicas,anuario,283
+2020,Río San Juan,peritacion tanatologica,anuario,47
+2020,Río San Juan,violencia dentro de la familia,anuario,112
+2020,Río San Juan,violencia sexual,anuario,113
+2021,Boaco,lesiones fisicas,anuario,474
+2021,Boaco,lesiones psiquicas,anuario,430
+2021,Boaco,peritacion tanatologica,anuario,32
+2021,Boaco,violencia dentro de la familia,anuario,167
+2021,Boaco,violencia sexual,anuario,127
+2021,Carazo,lesiones fisicas,anuario,1228
+2021,Carazo,lesiones psiquicas,anuario,550
+2021,Carazo,peritacion tanatologica,anuario,56
+2021,Carazo,violencia dentro de la familia,anuario,432
+2021,Carazo,violencia sexual,anuario,176
+2021,Chinandega,lesiones fisicas,anuario,1405
+2021,Chinandega,lesiones psiquicas,anuario,1663
+2021,Chinandega,peritacion tanatologica,anuario,127
+2021,Chinandega,violencia dentro de la familia,anuario,774
+2021,Chinandega,violencia sexual,anuario,327
+2021,Chontales,lesiones fisicas,anuario,809
+2021,Chontales,lesiones psiquicas,anuario,503
+2021,Chontales,peritacion tanatologica,anuario,87
+2021,Chontales,violencia dentro de la familia,anuario,227
+2021,Chontales,violencia sexual,anuario,151
+2021,Costa Caribe Norte,lesiones fisicas,anuario,1247
+2021,Costa Caribe Norte,lesiones psiquicas,anuario,853
+2021,Costa Caribe Norte,peritacion tanatologica,anuario,170
+2021,Costa Caribe Norte,violencia dentro de la familia,anuario,455
+2021,Costa Caribe Norte,violencia sexual,anuario,373
+2021,Costa Caribe Sur,lesiones fisicas,anuario,612
+2021,Costa Caribe Sur,lesiones psiquicas,anuario,545
+2021,Costa Caribe Sur,peritacion tanatologica,anuario,95
+2021,Costa Caribe Sur,violencia dentro de la familia,anuario,252
+2021,Costa Caribe Sur,violencia sexual,anuario,240
+2021,Estelí,lesiones fisicas,anuario,1027
+2021,Estelí,lesiones psiquicas,anuario,967
+2021,Estelí,peritacion tanatologica,anuario,78
+2021,Estelí,violencia dentro de la familia,anuario,385
+2021,Estelí,violencia sexual,anuario,179
+2021,Granada,lesiones fisicas,anuario,1006
+2021,Granada,lesiones psiquicas,anuario,909
+2021,Granada,peritacion tanatologica,anuario,66
+2021,Granada,violencia dentro de la familia,anuario,425
+2021,Granada,violencia sexual,anuario,201
+2021,Jinotega,lesiones fisicas,anuario,668
+2021,Jinotega,lesiones psiquicas,anuario,835
+2021,Jinotega,peritacion tanatologica,anuario,73
+2021,Jinotega,violencia dentro de la familia,anuario,271
+2021,Jinotega,violencia sexual,anuario,282
+2021,León,lesiones fisicas,anuario,1290
+2021,León,lesiones psiquicas,anuario,1392
+2021,León,peritacion tanatologica,anuario,90
+2021,León,violencia dentro de la familia,anuario,528
+2021,León,violencia sexual,anuario,240
+2021,Madriz,lesiones fisicas,anuario,404
+2021,Madriz,lesiones psiquicas,anuario,274
+2021,Madriz,peritacion tanatologica,anuario,38
+2021,Madriz,violencia dentro de la familia,anuario,95
+2021,Madriz,violencia sexual,anuario,89
+2021,Managua,lesiones fisicas,anuario,8610
+2021,Managua,lesiones psiquicas,anuario,6025
+2021,Managua,peritacion tanatologica,anuario,466
+2021,Managua,violencia dentro de la familia,anuario,3262
+2021,Managua,violencia sexual,anuario,1365
+2021,Masaya,lesiones fisicas,anuario,1708
+2021,Masaya,lesiones psiquicas,anuario,1333
+2021,Masaya,peritacion tanatologica,anuario,106
+2021,Masaya,violencia dentro de la familia,anuario,761
+2021,Masaya,violencia sexual,anuario,384
+2021,Matagalpa,lesiones fisicas,anuario,1321
+2021,Matagalpa,lesiones psiquicas,anuario,673
+2021,Matagalpa,peritacion tanatologica,anuario,210
+2021,Matagalpa,violencia dentro de la familia,anuario,291
+2021,Matagalpa,violencia sexual,anuario,293
+2021,Nueva Segovia,lesiones fisicas,anuario,309
+2021,Nueva Segovia,lesiones psiquicas,anuario,366
+2021,Nueva Segovia,peritacion tanatologica,anuario,55
+2021,Nueva Segovia,violencia dentro de la familia,anuario,119
+2021,Nueva Segovia,violencia sexual,anuario,142
+2021,Rivas,lesiones fisicas,anuario,673
+2021,Rivas,lesiones psiquicas,anuario,545
+2021,Rivas,peritacion tanatologica,anuario,78
+2021,Rivas,violencia dentro de la familia,anuario,235
+2021,Rivas,violencia sexual,anuario,131
+2021,Río San Juan,lesiones fisicas,anuario,305
+2021,Río San Juan,lesiones psiquicas,anuario,362
+2021,Río San Juan,peritacion tanatologica,anuario,38
+2021,Río San Juan,violencia dentro de la familia,anuario,150
+2021,Río San Juan,violencia sexual,anuario,103
+2022,Boaco,lesiones fisicas,anuario,374
+2022,Boaco,lesiones psiquicas,anuario,439
+2022,Boaco,peritacion tanatologica,anuario,43
+2022,Boaco,violencia dentro de la familia,anuario,243
+2022,Boaco,violencia sexual,anuario,123
+2022,Carazo,lesiones fisicas,anuario,1099
+2022,Carazo,lesiones psiquicas,anuario,523
+2022,Carazo,peritacion tanatologica,anuario,62
+2022,Carazo,violencia dentro de la familia,anuario,396
+2022,Carazo,violencia sexual,anuario,148
+2022,Chinandega,lesiones fisicas,anuario,1310
+2022,Chinandega,lesiones psiquicas,anuario,1804
+2022,Chinandega,peritacion tanatologica,anuario,140
+2022,Chinandega,violencia dentro de la familia,anuario,816
+2022,Chinandega,violencia sexual,anuario,365
+2022,Chontales,lesiones fisicas,anuario,818
+2022,Chontales,lesiones psiquicas,anuario,551
+2022,Chontales,peritacion tanatologica,anuario,76
+2022,Chontales,violencia dentro de la familia,anuario,236
+2022,Chontales,violencia sexual,anuario,170
+2022,Costa Caribe Norte,lesiones fisicas,anuario,1052
+2022,Costa Caribe Norte,lesiones psiquicas,anuario,1032
+2022,Costa Caribe Norte,peritacion tanatologica,anuario,170
+2022,Costa Caribe Norte,violencia dentro de la familia,anuario,538
+2022,Costa Caribe Norte,violencia sexual,anuario,370
+2022,Costa Caribe Sur,lesiones fisicas,anuario,584
+2022,Costa Caribe Sur,lesiones psiquicas,anuario,669
+2022,Costa Caribe Sur,peritacion tanatologica,anuario,101
+2022,Costa Caribe Sur,violencia dentro de la familia,anuario,266
+2022,Costa Caribe Sur,violencia sexual,anuario,230
+2022,Estelí,lesiones fisicas,anuario,934
+2022,Estelí,lesiones psiquicas,anuario,1215
+2022,Estelí,peritacion tanatologica,anuario,98
+2022,Estelí,violencia dentro de la familia,anuario,353
+2022,Estelí,violencia sexual,anuario,195
+2022,Granada,lesiones fisicas,anuario,961
+2022,Granada,lesiones psiquicas,anuario,803
+2022,Granada,peritacion tanatologica,anuario,67
+2022,Granada,violencia dentro de la familia,anuario,339
+2022,Granada,violencia sexual,anuario,174
+2022,Jinotega,lesiones fisicas,anuario,649
+2022,Jinotega,lesiones psiquicas,anuario,868
+2022,Jinotega,peritacion tanatologica,anuario,89
+2022,Jinotega,violencia dentro de la familia,anuario,271
+2022,Jinotega,violencia sexual,anuario,308
+2022,León,lesiones fisicas,anuario,1441
+2022,León,lesiones psiquicas,anuario,1547
+2022,León,peritacion tanatologica,anuario,121
+2022,León,violencia dentro de la familia,anuario,441
+2022,León,violencia sexual,anuario,297
+2022,Madriz,lesiones fisicas,anuario,435
+2022,Madriz,lesiones psiquicas,anuario,279
+2022,Madriz,peritacion tanatologica,anuario,67
+2022,Madriz,violencia dentro de la familia,anuario,99
+2022,Madriz,violencia sexual,anuario,80
+2022,Managua,lesiones fisicas,anuario,8018
+2022,Managua,lesiones psiquicas,anuario,6112
+2022,Managua,peritacion tanatologica,anuario,594
+2022,Managua,violencia dentro de la familia,anuario,3189
+2022,Managua,violencia sexual,anuario,1462
+2022,Masaya,lesiones fisicas,anuario,1469
+2022,Masaya,lesiones psiquicas,anuario,1188
+2022,Masaya,peritacion tanatologica,anuario,112
+2022,Masaya,violencia dentro de la familia,anuario,610
+2022,Masaya,violencia sexual,anuario,394
+2022,Matagalpa,lesiones fisicas,anuario,1122
+2022,Matagalpa,lesiones psiquicas,anuario,775
+2022,Matagalpa,peritacion tanatologica,anuario,204
+2022,Matagalpa,violencia dentro de la familia,anuario,266
+2022,Matagalpa,violencia sexual,anuario,333
+2022,Nueva Segovia,lesiones fisicas,anuario,279
+2022,Nueva Segovia,lesiones psiquicas,anuario,378
+2022,Nueva Segovia,peritacion tanatologica,anuario,38
+2022,Nueva Segovia,violencia dentro de la familia,anuario,112
+2022,Nueva Segovia,violencia sexual,anuario,126
+2022,Rivas,lesiones fisicas,anuario,683
+2022,Rivas,lesiones psiquicas,anuario,491
+2022,Rivas,peritacion tanatologica,anuario,84
+2022,Rivas,violencia dentro de la familia,anuario,266
+2022,Rivas,violencia sexual,anuario,134
+2022,Río San Juan,lesiones fisicas,anuario,245
+2022,Río San Juan,lesiones psiquicas,anuario,427
+2022,Río San Juan,peritacion tanatologica,anuario,44
+2022,Río San Juan,violencia dentro de la familia,anuario,145
+2022,Río San Juan,violencia sexual,anuario,133
+2023,Boaco,lesiones fisicas,boletines,328
+2023,Boaco,lesiones psiquicas,boletines,423
+2023,Boaco,peritacion tanatologica,boletines,39
+2023,Boaco,violencia dentro de la familia,boletines,196
+2023,Boaco,violencia sexual,boletines,153
+2023,Carazo,lesiones fisicas,boletines,972
+2023,Carazo,lesiones psiquicas,boletines,628
+2023,Carazo,peritacion tanatologica,boletines,85
+2023,Carazo,violencia dentro de la familia,boletines,410
+2023,Carazo,violencia sexual,boletines,177
+2023,Chinandega,lesiones fisicas,boletines,1206
+2023,Chinandega,lesiones psiquicas,boletines,1543
+2023,Chinandega,peritacion tanatologica,boletines,143
+2023,Chinandega,violencia dentro de la familia,boletines,637
+2023,Chinandega,violencia sexual,boletines,323
+2023,Chontales,lesiones fisicas,boletines,685
+2023,Chontales,lesiones psiquicas,boletines,585
+2023,Chontales,peritacion tanatologica,boletines,59
+2023,Chontales,violencia dentro de la familia,boletines,282
+2023,Chontales,violencia sexual,boletines,174
+2023,Costa Caribe Norte,lesiones fisicas,boletines,929
+2023,Costa Caribe Norte,lesiones psiquicas,boletines,1230
+2023,Costa Caribe Norte,peritacion tanatologica,boletines,176
+2023,Costa Caribe Norte,violencia dentro de la familia,boletines,520
+2023,Costa Caribe Norte,violencia sexual,boletines,380
+2023,Costa Caribe Sur,lesiones fisicas,boletines,547
+2023,Costa Caribe Sur,lesiones psiquicas,boletines,732
+2023,Costa Caribe Sur,peritacion tanatologica,boletines,116
+2023,Costa Caribe Sur,violencia dentro de la familia,boletines,290
+2023,Costa Caribe Sur,violencia sexual,boletines,261
+2023,Estelí,lesiones fisicas,boletines,978
+2023,Estelí,lesiones psiquicas,boletines,1355
+2023,Estelí,peritacion tanatologica,boletines,102
+2023,Estelí,violencia dentro de la familia,boletines,481
+2023,Estelí,violencia sexual,boletines,203
+2023,Granada,lesiones fisicas,boletines,891
+2023,Granada,lesiones psiquicas,boletines,851
+2023,Granada,peritacion tanatologica,boletines,84
+2023,Granada,violencia dentro de la familia,boletines,415
+2023,Granada,violencia sexual,boletines,177
+2023,Jinotega,lesiones fisicas,boletines,711
+2023,Jinotega,lesiones psiquicas,boletines,916
+2023,Jinotega,peritacion tanatologica,boletines,83
+2023,Jinotega,violencia dentro de la familia,boletines,195
+2023,Jinotega,violencia sexual,boletines,321
+2023,León,lesiones fisicas,boletines,1363
+2023,León,lesiones psiquicas,boletines,1429
+2023,León,peritacion tanatologica,boletines,100
+2023,León,violencia dentro de la familia,boletines,396
+2023,León,violencia sexual,boletines,312
+2023,Madriz,lesiones fisicas,boletines,433
+2023,Madriz,lesiones psiquicas,boletines,242
+2023,Madriz,peritacion tanatologica,boletines,58
+2023,Madriz,violencia dentro de la familia,boletines,123
+2023,Madriz,violencia sexual,boletines,78
+2023,Managua,lesiones fisicas,boletines,8305
+2023,Managua,lesiones psiquicas,boletines,6497
+2023,Managua,peritacion tanatologica,boletines,642
+2023,Managua,violencia dentro de la familia,boletines,3219
+2023,Managua,violencia sexual,boletines,1416
+2023,Masaya,lesiones fisicas,boletines,1457
+2023,Masaya,lesiones psiquicas,boletines,1107
+2023,Masaya,peritacion tanatologica,boletines,127
+2023,Masaya,violencia dentro de la familia,boletines,581
+2023,Masaya,violencia sexual,boletines,484
+2023,Matagalpa,lesiones fisicas,boletines,1017
+2023,Matagalpa,lesiones psiquicas,boletines,728
+2023,Matagalpa,peritacion tanatologica,boletines,191
+2023,Matagalpa,violencia dentro de la familia,boletines,241
+2023,Matagalpa,violencia sexual,boletines,337
+2023,Nueva Segovia,lesiones fisicas,boletines,327
+2023,Nueva Segovia,lesiones psiquicas,boletines,451
+2023,Nueva Segovia,peritacion tanatologica,boletines,55
+2023,Nueva Segovia,violencia dentro de la familia,boletines,132
+2023,Nueva Segovia,violencia sexual,boletines,185
+2023,Rivas,lesiones fisicas,boletines,590
+2023,Rivas,lesiones psiquicas,boletines,406
+2023,Rivas,peritacion tanatologica,boletines,62
+2023,Rivas,violencia dentro de la familia,boletines,172
+2023,Rivas,violencia sexual,boletines,133
+2023,Río San Juan,lesiones fisicas,boletines,244
+2023,Río San Juan,lesiones psiquicas,boletines,416
+2023,Río San Juan,peritacion tanatologica,boletines,40
+2023,Río San Juan,violencia dentro de la familia,boletines,138
+2023,Río San Juan,violencia sexual,boletines,157
